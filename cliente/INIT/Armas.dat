@@ -1,5 +1,5 @@
 [INIT]
-NumArmas=27
+NumArmas=33
 
 [Arma1]
 Dir1=4719 'norte
@@ -37,7 +37,8 @@ Dir1=10321
 Dir2=10323
 Dir3=10320
 Dir4=10322
-Aura=16186
+Aura=16457
+AuraFrames=4
 Color=-1
 
 'Arco
@@ -69,7 +70,9 @@ Dir3=13383
 Dir1=13384
 Dir4=13385
 Dir2=13386
-Aura=16187
+Aura=16584
+AuraFrames=12
+AuraY=12
 Color=-1
 
 'baculo +20 amarillo
@@ -93,7 +96,6 @@ Dir3=1009
 Dir1=1010
 Dir4=1011
 Dir2=1012
-Aura=16185
 Color=-1
 
 
@@ -111,7 +113,8 @@ Dir3=13940
 Dir1=13941
 Dir4=13942
 Dir2=13943
-Aura=16188
+Aura=16469
+AuraFrames=4
 Color=-1
 
 
@@ -121,7 +124,6 @@ Dir3=13967
 Dir1=13968
 Dir4=13969
 Dir2=13970
-Aura=16188
 Color=-1
 
 'ESPADA ARGENTUM
@@ -130,7 +132,9 @@ Dir3=14433
 Dir1=14434
 Dir4=14435
 Dir2=14436
-Aura=16189
+Aura=16461
+AuraFrames=4
+AuraY=12
 Color=-1
 
 'Daga Sagrada
@@ -204,3 +208,63 @@ Dir3=16181
 Dir1=16182
 Dir4=16183
 Dir2=16184
+
+'Espada de los Dioses (solo GM)
+[Arma28]
+Dir3=16448
+Dir1=16449
+Dir4=16450
+Dir2=16451
+Aura=16572
+AuraFrames=12
+AuraY=12
+Color=-1
+
+'Baculo +30 remolino
+[Arma29]
+Dir3=1009
+Dir1=1010
+Dir4=1011
+Dir2=1012
+Aura=16596
+AuraFrames=12
+AuraY=12
+Color=-1
+
+'Arco Argentum Pesado aura bordo y rosa
+[Arma30]
+Dir3=16511
+Dir1=16512
+Dir4=16513
+Dir2=16514
+Aura=16484
+AuraFrames=4
+AuraY=12
+Color=-1
+
+'Daga Helada: aura nube de hielo celeste y blanco que respira, con copo de nieve (hoja propia celeste y blanca)
+[Arma31]
+Dir3=16568
+Dir1=16569
+Dir4=16570
+Dir2=16571
+Aura=16533
+AuraFrames=12
+AuraY=57
+Color=-1
+
+'Espada Argentum (Newbie): mismo grafico que la Argentum pero SIN aura
+[Arma32]
+Dir3=14433
+Dir1=14434
+Dir4=14435
+Dir2=14436
+Color=-1
+
+'Arco de Oro: mismo grafico que el Arco Liviano/Largo pero SIN aura
+[Arma33]
+Dir3=13940
+Dir1=13941
+Dir4=13942
+Dir2=13943
+Color=-1
