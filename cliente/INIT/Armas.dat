@@ -1,5 +1,5 @@
 [INIT]
-NumArmas=33
+NumArmas=34
 
 [Arma1]
 Dir1=4719 'norte
@@ -124,6 +124,9 @@ Dir3=13967
 Dir1=13968
 Dir4=13969
 Dir2=13970
+Aura=8395
+AuraFrames=12
+AuraY=12
 Color=-1
 
 'ESPADA ARGENTUM
@@ -143,6 +146,8 @@ Dir3=14592
 Dir1=14593
 Dir4=14594
 Dir2=14595
+Aura=8440
+AuraY=12
 
 
 'Honda
@@ -159,6 +164,8 @@ Dir3=14708
 Dir1=14709
 Dir4=14710
 Dir2=14711
+Aura=8441
+AuraY=12
 
 'Arco Sagrado
 [Arma21]
@@ -166,6 +173,8 @@ Dir3=14735
 Dir1=14736
 Dir4=14737
 Dir2=14738
+Aura=8442
+AuraY=12
 
 'Bacu Sagrado
 [Arma22]
@@ -173,6 +182,8 @@ Dir3=14816
 Dir1=14817
 Dir4=14818
 Dir2=14819
+Aura=8443
+AuraY=12
 
 'Martillo
 [Arma23]
@@ -180,6 +191,8 @@ Dir3=15235
 Dir1=15236
 Dir4=15237
 Dir2=15238
+Aura=8444
+AuraY=12
 
 'Mazo Oscuro
 [Arma24]
@@ -201,6 +214,10 @@ Dir3=15787
 Dir1=15788
 Dir4=15789
 Dir2=15790
+Aura=8407
+AuraFrames=12
+AuraY=12
+Color=-1
 
 'Baculo amarillito
 [Arma27]
@@ -267,4 +284,15 @@ Dir3=13940
 Dir1=13941
 Dir4=13942
 Dir2=13943
+Color=-1
+
+'Arco Largo Lineal: arco marron oscuro como su icono
+[Arma34]
+Dir3=8576
+Dir1=8589
+Dir4=8570
+Dir2=8583
+Aura=8419
+AuraFrames=12
+AuraY=12
 Color=-1
